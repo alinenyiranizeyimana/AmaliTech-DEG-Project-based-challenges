@@ -9,7 +9,7 @@ Across **96,470 delivered orders**, **6.8% arrived late** (3.9% more than 5 days
 | Deliverable | Link |
 |---|---|
 | Notebook (GitHub) | [last_mile_logistics_audit.ipynb](https://github.com/alinenyiranizeyimana/AmaliTech-DEG-Project-based-challenges/blob/main/data-engineering/Logistics-auditor/last_mile_logistics_audit.ipynb) |
-| Notebook HTML export (GitHub) | [View rendered with all charts](https://htmlpreview.github.io/?https://github.com/alinenyiranizeyimana/AmaliTech-DEG-Project-based-challenges/blob/main/data-engineering/Logistics-auditor/last_mile_logistics_audit.html) · [File on GitHub (download)](https://github.com/alinenyiranizeyimana/AmaliTech-DEG-Project-based-challenges/blob/main/data-engineering/Logistics-auditor/last_mile_logistics_audit.html) |
+| Notebook HTML export (GitHub) | (https://htmlpreview.github.io/?https://github.com/alinenyiranizeyimana/AmaliTech-DEG-Project-based-challenges/blob/main/data-engineering/Logistics-auditor/last_mile_logistics_audit.html)  [last_mile_logistics_audit.html](https://github.com/alinenyiranizeyimana/AmaliTech-DEG-Project-based-challenges/blob/main/data-engineering/Logistics-auditor/last_mile_logistics_audit.html) |
 | Dashboard (Streamlit Community Cloud) | https://last-mile-logistics.streamlit.app/ |
 | Presentation (slides) | [Presentation on Google Drive](https://drive.google.com/file/d/1ePC3HyDf-O6tGJhyx_dd7kwu9HRmPHAX/view?usp=sharing) |
 
